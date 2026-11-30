@@ -9,7 +9,7 @@
 # マルチステージビルド: 「build」段階でコンパイラなどを使って gem とアセットを用意し、
 # 最終イメージには実行に必要なものだけをコピーする。結果、イメージが小さく、攻撃面も狭くなる。
 
-ARG RUBY_VERSION=3.4.10
+ARG RUBY_VERSION=3.4.13
 
 # ---------- base: 実行時にも必要なもの ----------
 FROM docker.io/library/ruby:${RUBY_VERSION}-slim AS base
